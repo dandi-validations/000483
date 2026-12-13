@@ -1,0 +1,365 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T02:57:22+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T02:57:22+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000483 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000483 --output ./derivatives bash './code/run.sh' '.' '000483' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000483/draft/dandiset.yaml?versionId=0tyYJ09mIs0Qe8j8UD2KMLlo14osoTSG'"...
+2026-12-13T02:57:22+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000483 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS112/sub-SKKS112_ses-20210526T153623_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS112/sub-SKKS112_ses-20210526T152530_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS112/sub-SKKS112_ses-20210526T155720_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS112/sub-SKKS112_ses-20210526T154632_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS103/sub-SKKS103_ses-20210304T105956_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS103/sub-SKKS103_ses-20210304T111435_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS124/sub-SKKS124_ses-20220720T111518_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS124/sub-SKKS124_ses-20220720T113959_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS103/sub-SKKS103_ses-20210304T113134_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201123T134059_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS125/sub-SKKS125_ses-20220721T085631_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201123T132634_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS125/sub-SKKS125_ses-20220726T094802_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201119T155743_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS125/sub-SKKS125_ses-20220726T100752_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201119T161224_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201119T160316_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201123T132129_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS125/sub-SKKS125_ses-20220729T103425_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS125/sub-SKKS125_ses-20220721T091136_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201119T155230_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS080/sub-SKKS080_ses-20201123T133553_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS116/sub-SKKS116_ses-20210526T175539_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS125/sub-SKKS125_ses-20220810T125750_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS127/sub-SKKS127_ses-20220729T132707_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS116/sub-SKKS116_ses-20210526T174455_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210429T110407_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS127/sub-SKKS127_ses-20220727T114619_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210216T121508_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20201205T115332_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210216T122844_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS127/sub-SKKS127_ses-20220811T120611_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS127/sub-SKKS127_ses-20220729T134326_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210429T105838_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20201205T120814_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20201205T121613_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210118T170423_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210405T145132_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210405T150658_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210312T104937_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20201205T120116_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210312T103559_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210504T175041_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210518T162426_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210118T163414_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210518T163913_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210504T180535_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS089/sub-SKKS089_ses-20210312T102209_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210118T162630_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS095/sub-SKKS095_ses-20210217T110829_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210118T164101_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210216T115102_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210216T113527_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210504T172457_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210518T160036_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210504T170825_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS095/sub-SKKS095_ses-20210217T112224_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210518T154530_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210405T142558_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS097/sub-SKKS097_ses-20210217T114948_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS100/sub-SKKS100_ses-20210311T105810_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS100/sub-SKKS100_ses-20210216T165128_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS100/sub-SKKS100_ses-20210311T111240_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS100/sub-SKKS100_ses-20210216T163419_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS088/sub-SKKS088_ses-20210405T140935_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS097/sub-SKKS097_ses-20210217T120353_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS100/sub-SKKS100_ses-20210311T104422_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS094/sub-SKKS094_ses-20210304T100347_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS094/sub-SKKS094_ses-20210304T101750_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS081/sub-SKKS081_ses-20201119T163121_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS094/sub-SKKS094_ses-20210304T103250_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS081/sub-SKKS081_ses-20201119T163926_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS094/sub-SKKS094_ses-20210217T103847_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS081/sub-SKKS081_ses-20201119T162607_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS094/sub-SKKS094_ses-20210217T102429_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS081/sub-SKKS081_ses-20201119T164713_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS092/sub-SKKS092_ses-20210304T121047_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS093/sub-SKKS093_ses-20210304T131926_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS093/sub-SKKS093_ses-20210217T094707_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS092/sub-SKKS092_ses-20210217T092325_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS092/sub-SKKS092_ses-20210304T115643_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS092/sub-SKKS092_ses-20210304T122622_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS092/sub-SKKS092_ses-20210217T090900_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS093/sub-SKKS093_ses-20210304T124942_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20201205T125624_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210504T182915_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS093/sub-SKKS093_ses-20210304T130308_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS093/sub-SKKS093_ses-20210217T100038_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20201205T125046_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210518T172103_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210312T094026_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210429T122605_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20201205T124341_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20201205T123713_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210216T153426_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210405T160703_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210405T153242_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210203T124115_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210518T170503_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210312T092623_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210216T152112_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210429T122111_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210518T174412_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210504T192421_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210312T095733_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20201205T131426_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210405T163554_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210216T155649_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS090/sub-SKKS090_ses-20210504T184425_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210311T113531_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210526T141845_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210311T120401_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210526T142953_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210427T161104_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210518T175848_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210504T190709_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210405T165051_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210203T120352_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210216T161154_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210311T114937_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20201205T132236_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210427T161603_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS091/sub-SKKS091_ses-20210203T121734_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS098/sub-SKKS098_ses-20210217T122711_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS098/sub-SKKS098_ses-20210217T124403_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS126/sub-SKKS126_ses-20220727T095614_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS126/sub-SKKS126_ses-20220727T093446_behavior+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000483/sub-SKKS126/sub-SKKS126_ses-20220729T113040_behavior+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 128)
+Registered 128 of 128 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000483 (--missing-file-content=stream, -J 8) ===
+2026-12-13 02:57:29,123 [    INFO] Validating 128 files
+2026-12-13 02:57:36,984 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:37,481 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:37,703 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:37,815 [    INFO] [1/128] sub-SKKS095/sub-SKKS095_ses-20210217T112224_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:38,054 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:38,240 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:38,307 [    INFO] [2/128] sub-SKKS095/sub-SKKS095_ses-20210217T110829_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:38,453 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:38,494 [    INFO] [3/128] sub-SKKS116/sub-SKKS116_ses-20210526T174455_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:38,553 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:38,761 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:57:38,775 [    INFO] [4/128] sub-SKKS116/sub-SKKS116_ses-20210526T175539_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:39,109 [    INFO] [5/128] sub-SKKS090/sub-SKKS090_ses-20210518T172103_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:39,204 [    INFO] [6/128] sub-SKKS090/sub-SKKS090_ses-20201205T125046_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:39,307 [    INFO] [7/128] sub-SKKS090/sub-SKKS090_ses-20210216T153426_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:39,495 [    INFO] [8/128] sub-SKKS090/sub-SKKS090_ses-20210504T184425_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:40,330 [    INFO] [9/128] sub-SKKS090/sub-SKKS090_ses-20210405T153242_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:40,870 [    INFO] [10/128] sub-SKKS090/sub-SKKS090_ses-20210405T160703_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:41,006 [    INFO] [11/128] sub-SKKS090/sub-SKKS090_ses-20210429T122605_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:41,541 [    INFO] [12/128] sub-SKKS090/sub-SKKS090_ses-20210312T092623_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:41,920 [    INFO] [13/128] sub-SKKS090/sub-SKKS090_ses-20210504T182915_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:42,002 [    INFO] [14/128] sub-SKKS090/sub-SKKS090_ses-20201205T124341_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:42,079 [    INFO] [15/128] sub-SKKS090/sub-SKKS090_ses-20201205T125624_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:42,184 [    INFO] [16/128] sub-SKKS090/sub-SKKS090_ses-20210216T152112_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:42,760 [    INFO] [17/128] sub-SKKS090/sub-SKKS090_ses-20201205T123713_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:43,314 [    INFO] [18/128] sub-SKKS090/sub-SKKS090_ses-20210429T122111_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:43,593 [    INFO] [19/128] sub-SKKS090/sub-SKKS090_ses-20210203T124115_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:44,094 [    INFO] [20/128] sub-SKKS090/sub-SKKS090_ses-20210312T095733_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:44,704 [    INFO] [21/128] sub-SKKS090/sub-SKKS090_ses-20210518T170503_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:44,709 [    INFO] [22/128] sub-SKKS097/sub-SKKS097_ses-20210217T120353_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:44,827 [    INFO] [23/128] sub-SKKS097/sub-SKKS097_ses-20210217T114948_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:44,860 [    INFO] [24/128] sub-SKKS090/sub-SKKS090_ses-20210312T094026_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:45,440 [    INFO] [25/128] sub-SKKS091/sub-SKKS091_ses-20210518T175848_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:45,902 [    INFO] [26/128] sub-SKKS091/sub-SKKS091_ses-20210405T163554_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:46,221 [    INFO] [27/128] sub-SKKS091/sub-SKKS091_ses-20210203T120352_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:46,687 [    INFO] [28/128] sub-SKKS091/sub-SKKS091_ses-20210405T165051_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:47,128 [    INFO] [29/128] sub-SKKS091/sub-SKKS091_ses-20201205T131426_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:47,271 [    INFO] [30/128] sub-SKKS091/sub-SKKS091_ses-20210504T190709_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:47,437 [    INFO] [31/128] sub-SKKS091/sub-SKKS091_ses-20210427T161104_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:47,605 [    INFO] [32/128] sub-SKKS091/sub-SKKS091_ses-20210526T142953_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:47,820 [    INFO] [33/128] sub-SKKS091/sub-SKKS091_ses-20201205T132236_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:48,589 [    INFO] [34/128] sub-SKKS091/sub-SKKS091_ses-20210427T161603_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:48,636 [    INFO] [35/128] sub-SKKS091/sub-SKKS091_ses-20210311T113531_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:49,123 [    INFO] [36/128] sub-SKKS091/sub-SKKS091_ses-20210216T155649_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:49,706 [    INFO] [37/128] sub-SKKS091/sub-SKKS091_ses-20210311T114937_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:49,901 [    INFO] [38/128] sub-SKKS091/sub-SKKS091_ses-20210518T174412_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:49,956 [    INFO] [39/128] sub-SKKS091/sub-SKKS091_ses-20210216T161154_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:50,001 [    INFO] [40/128] sub-SKKS091/sub-SKKS091_ses-20210203T121734_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:50,680 [    INFO] [41/128] sub-SKKS091/sub-SKKS091_ses-20210504T192421_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:51,039 [    INFO] [42/128] sub-SKKS091/sub-SKKS091_ses-20210311T120401_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:51,281 [    INFO] [43/128] sub-SKKS091/sub-SKKS091_ses-20210526T141845_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:51,505 [    INFO] [44/128] sub-SKKS081/sub-SKKS081_ses-20201119T162607_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:51,999 [    INFO] [45/128] sub-SKKS081/sub-SKKS081_ses-20201119T164713_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:52,224 [    INFO] [46/128] sub-SKKS081/sub-SKKS081_ses-20201119T163121_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:52,500 [    INFO] [47/128] sub-SKKS081/sub-SKKS081_ses-20201119T163926_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:52,654 [    INFO] [48/128] sub-SKKS094/sub-SKKS094_ses-20210304T100347_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:53,163 [    INFO] [49/128] sub-SKKS094/sub-SKKS094_ses-20210304T103250_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:53,696 [    INFO] [50/128] sub-SKKS094/sub-SKKS094_ses-20210217T103847_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:53,851 [    INFO] [51/128] sub-SKKS094/sub-SKKS094_ses-20210304T101750_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:54,074 [    INFO] [52/128] sub-SKKS094/sub-SKKS094_ses-20210217T102429_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:54,385 [    INFO] [53/128] sub-SKKS089/sub-SKKS089_ses-20210504T180535_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:54,891 [    INFO] [54/128] sub-SKKS089/sub-SKKS089_ses-20201205T115332_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:55,062 [    INFO] [55/128] sub-SKKS089/sub-SKKS089_ses-20210216T122844_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:55,305 [    INFO] [56/128] sub-SKKS089/sub-SKKS089_ses-20210518T163913_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:55,435 [    INFO] [57/128] sub-SKKS089/sub-SKKS089_ses-20210118T170423_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:56,306 [    INFO] [58/128] sub-SKKS089/sub-SKKS089_ses-20210216T121508_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:56,337 [    INFO] [59/128] sub-SKKS089/sub-SKKS089_ses-20201205T121613_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:56,563 [    INFO] [60/128] sub-SKKS089/sub-SKKS089_ses-20210312T102209_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:56,708 [    INFO] [61/128] sub-SKKS089/sub-SKKS089_ses-20210429T110407_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:57,513 [    INFO] [62/128] sub-SKKS089/sub-SKKS089_ses-20210405T150658_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:57,690 [    INFO] [63/128] sub-SKKS089/sub-SKKS089_ses-20210312T103559_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:57,722 [    INFO] [64/128] sub-SKKS089/sub-SKKS089_ses-20201205T120814_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:58,367 [    INFO] [65/128] sub-SKKS089/sub-SKKS089_ses-20210312T104937_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:58,926 [    INFO] [66/128] sub-SKKS089/sub-SKKS089_ses-20210518T162426_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:59,093 [    INFO] [67/128] sub-SKKS089/sub-SKKS089_ses-20210504T175041_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:59,257 [    INFO] [68/128] sub-SKKS089/sub-SKKS089_ses-20210405T145132_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:59,392 [    INFO] [69/128] sub-SKKS089/sub-SKKS089_ses-20210429T105838_behavior+ophys.nwb: 2 issues
+2026-12-13 02:57:59,853 [    INFO] [70/128] sub-SKKS089/sub-SKKS089_ses-20201205T120116_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:00,296 [    INFO] [71/128] sub-SKKS098/sub-SKKS098_ses-20210217T122711_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:00,400 [    INFO] [72/128] sub-SKKS098/sub-SKKS098_ses-20210217T124403_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:01,031 [    INFO] [73/128] sub-SKKS080/sub-SKKS080_ses-20201123T132129_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:01,465 [    INFO] [74/128] sub-SKKS080/sub-SKKS080_ses-20201123T134059_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:01,487 [    INFO] [75/128] sub-SKKS080/sub-SKKS080_ses-20201119T155230_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:01,768 [    INFO] [76/128] sub-SKKS080/sub-SKKS080_ses-20201119T161224_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:01,903 [    INFO] [77/128] sub-SKKS080/sub-SKKS080_ses-20201123T132634_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:02,286 [    INFO] [78/128] sub-SKKS080/sub-SKKS080_ses-20201119T160316_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:02,801 [    INFO] [79/128] sub-SKKS080/sub-SKKS080_ses-20201119T155743_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:03,022 [    INFO] [80/128] sub-SKKS080/sub-SKKS080_ses-20201123T133553_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:03,912 [    INFO] [81/128] sub-SKKS125/sub-SKKS125_ses-20220726T094802_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:04,434 [    INFO] [82/128] sub-SKKS125/sub-SKKS125_ses-20220721T085631_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:04,437 [    INFO] [83/128] sub-SKKS125/sub-SKKS125_ses-20220721T091136_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:04,604 [    INFO] [84/128] sub-SKKS125/sub-SKKS125_ses-20220810T125750_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:04,928 [    INFO] [85/128] sub-SKKS125/sub-SKKS125_ses-20220729T103425_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:05,122 [    INFO] [86/128] sub-SKKS125/sub-SKKS125_ses-20220726T100752_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:05,582 [    INFO] [87/128] sub-SKKS103/sub-SKKS103_ses-20210304T105956_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:05,895 [    INFO] [88/128] sub-SKKS103/sub-SKKS103_ses-20210304T113134_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:06,525 [    INFO] [89/128] sub-SKKS103/sub-SKKS103_ses-20210304T111435_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:06,939 [    INFO] [90/128] sub-SKKS112/sub-SKKS112_ses-20210526T153623_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:07,440 [    INFO] [91/128] sub-SKKS112/sub-SKKS112_ses-20210526T152530_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:07,520 [    INFO] [92/128] sub-SKKS112/sub-SKKS112_ses-20210526T154632_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:07,680 [    INFO] [93/128] sub-SKKS124/sub-SKKS124_ses-20220720T111518_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:07,732 [    INFO] [94/128] sub-SKKS112/sub-SKKS112_ses-20210526T155720_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:07,806 [    INFO] [95/128] sub-SKKS124/sub-SKKS124_ses-20220720T113959_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:08,510 [    INFO] [96/128] sub-SKKS127/sub-SKKS127_ses-20220729T134326_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:09,362 [    INFO] [97/128] sub-SKKS127/sub-SKKS127_ses-20220727T114619_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:09,647 [    INFO] [98/128] sub-SKKS127/sub-SKKS127_ses-20220811T120611_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:10,054 [    INFO] [99/128] sub-SKKS127/sub-SKKS127_ses-20220729T132707_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:10,431 [    INFO] [100/128] sub-SKKS088/sub-SKKS088_ses-20210518T154530_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:10,462 [    INFO] [101/128] sub-SKKS088/sub-SKKS088_ses-20210118T164101_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:10,462 [    INFO] [102/128] sub-SKKS088/sub-SKKS088_ses-20210504T172457_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:10,701 [    INFO] [103/128] sub-SKKS088/sub-SKKS088_ses-20210405T142558_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:10,852 [    INFO] [104/128] sub-SKKS088/sub-SKKS088_ses-20210118T163414_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:11,922 [    INFO] [105/128] sub-SKKS088/sub-SKKS088_ses-20210216T115102_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:12,170 [    INFO] [106/128] sub-SKKS088/sub-SKKS088_ses-20210504T170825_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:12,445 [    INFO] [107/128] sub-SKKS088/sub-SKKS088_ses-20210518T160036_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:12,981 [    INFO] [108/128] sub-SKKS088/sub-SKKS088_ses-20210118T162630_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:13,130 [    INFO] [109/128] sub-SKKS088/sub-SKKS088_ses-20210405T140935_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:13,140 [    INFO] [110/128] sub-SKKS088/sub-SKKS088_ses-20210216T113527_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:13,244 [    INFO] [111/128] sub-SKKS093/sub-SKKS093_ses-20210304T124942_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:13,605 [    INFO] [112/128] sub-SKKS093/sub-SKKS093_ses-20210304T130308_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:14,370 [    INFO] [113/128] sub-SKKS093/sub-SKKS093_ses-20210304T131926_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:14,684 [    INFO] [114/128] sub-SKKS093/sub-SKKS093_ses-20210217T100038_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:14,891 [    INFO] [115/128] sub-SKKS093/sub-SKKS093_ses-20210217T094707_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:15,820 [    INFO] [116/128] sub-SKKS126/sub-SKKS126_ses-20220729T113040_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:15,822 [    INFO] [117/128] sub-SKKS126/sub-SKKS126_ses-20220727T095614_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:15,973 [    INFO] [118/128] sub-SKKS126/sub-SKKS126_ses-20220727T093446_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:16,112 [    INFO] [119/128] sub-SKKS092/sub-SKKS092_ses-20210304T122622_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:16,142 [    INFO] [120/128] sub-SKKS092/sub-SKKS092_ses-20210304T121047_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:16,949 [    INFO] [121/128] sub-SKKS092/sub-SKKS092_ses-20210217T090900_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:17,138 [    INFO] [122/128] sub-SKKS092/sub-SKKS092_ses-20210304T115643_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:17,602 [    INFO] [123/128] sub-SKKS092/sub-SKKS092_ses-20210217T092325_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:18,119 [    INFO] [124/128] sub-SKKS100/sub-SKKS100_ses-20210216T165128_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:18,514 [    INFO] [125/128] sub-SKKS100/sub-SKKS100_ses-20210311T105810_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:18,604 [    INFO] [126/128] sub-SKKS100/sub-SKKS100_ses-20210311T111240_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:18,608 [    INFO] [127/128] sub-SKKS100/sub-SKKS100_ses-20210216T163419_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:18,709 [    INFO] [128/128] sub-SKKS100/sub-SKKS100_ses-20210311T104422_behavior+ophys.nwb: 2 issues
+2026-12-13 02:58:19,991 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 384
+By severity:
+  WARNING: 256
+  INFO: 128
+By validator:
+  nwbinspector: 256
+  dandi: 128
+By standard:
+  N/A: 256
+  DANDI-LAYOUT: 128
+2026-12-13 02:58:19,992 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.57.27Z-4133.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 02:58:20,537 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.58.20Z-33097.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000483/000483/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000483/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T02:58:24+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000483 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000483 --output ./derivatives bash './code/run.sh' '.' '000483' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000483/draft/dandiset.yaml?versionId=0tyYJ09mIs0Qe8j8UD2KMLlo14osoTSG'
+Log files location: ./logs/duct_
+Wall Clock Time: 61.959 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.6 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 433.9 GB
+Memory Peak Percentage: 11.60%
+Memory Average Percentage: 8.71%
+CPU Peak Usage: 499.20%
+Average CPU Usage: 197.35%
+
